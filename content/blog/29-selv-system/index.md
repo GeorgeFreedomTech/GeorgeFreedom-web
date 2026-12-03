@@ -51,9 +51,9 @@ Our goal will be a simple, resilient, and fully analog low-voltage system (**SEL
 First, let's look at the commonly available options for assembling an independent (**off-grid**) system. Then, considering our situation, needs, and budget, we will pick suitable components and wire them up.
 
 For our independent system, we only need **3 core elements**:
-* **1. Energy harvesting**
-* **2. Charge management**
-* **3. Energy storage**
+1. **Energy harvesting**
+2. **Charge management**
+3. **Energy storage**
 
 ### 1. Energy Harvesting - Solar Panels (Mono vs. Poly)
 
@@ -184,9 +184,7 @@ Converter for charging **smartphones, power banks, and laptops**.
 
 * Connect via a fused terminal block directly from the battery, or from the controller's LOAD terminals (strictly for low loads up to 10A).
 
----
-
-### Emergency SELV System Functionality
+## IV. Emergency SELV System Functionality
 
 With a 100 Ah LiFePO4 battery, total stored energy is 1,280 Wh (assuming 90% real discharge, usable capacity is ~1,150 Wh).
 
@@ -208,7 +206,19 @@ Real loads and runtime strictly on battery power (with 0% solar input):
 
 The battery guarantees full operation for approx. 10 consecutive days.
 
-## IV. True Independence vs. Disposable Tech
+## V. Designing an Emergency SELV system
+
+An SELV system can be built in many different configurations and layouts. When designing one, we should first consider **what it is intended to do**. A system designed to charge a few smartphones and power several LED lights will require a very different battery capacity and solar panel setup from one intended to run a washing machine, kitchen appliances, or workshop equipment. 
+
+We must also consider **where** the system will operate. The options and limitations are quite different in Europe's temperate climate compared to - for example - regions near the equator.
+
+Another important factor is whether we intend to install the system **permanently** or use it as a **portable** power source.
+
+In some cases, building several smaller, independent SELV systems may make more sense. In others, a single, more robust system will be the better solution.
+
+In other words, before buying any components or putting anything together, our first task is to carefully think it over, calculate the requirements, and design how the system will work.
+
+## VI. Conclusion: True Independence vs. Disposable Tech
 
 Our **Emergency SELV system** is complete. Building it in a **DIY** style refreshed our basic understanding of electricity and likely taught us something new. More importantly, we gained a solid degree of **independence** and **self-reliance** - during a multi-day blackout, we have a reliable power foundation ready for work and survival.
 
