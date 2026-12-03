@@ -30,7 +30,7 @@ So let's build our own **emergency communication system**. We want it to be low-
 
 * A backup system for basic communication.
 
-* Our system can be combined with a solar power system - see the previous [SELV article](link).
+* Our system can be combined with a solar power system - see the previous article about building a [DIY Off-Grid SELV Power System](/building-a-diy-off-grid-power-system-a-zero-cloud-emergency-backup).
 
 * The system can be expanded further as needed.
 
@@ -57,7 +57,7 @@ We need only three components and some software to build a functional communicat
 
 ### 0. How a Mesh Network Works
 
-The basic idea is a number of devices (called **nodes**) equipped with the appropriate **Meshtastic** software and communicating with each other over radio frequencies. Communication between nodes is possible only within radio range. A clear line of sight is ideal, because any obstacles (walls, trees, etc.) significantly reduce the range. Nodes can be portable or stationary. Each node is powered by its own battery. We can use our existing [SELV system](link) to recharge them.
+The basic idea is a number of devices (called **nodes**) equipped with the appropriate **Meshtastic** software and communicating with each other over radio frequencies. Communication between nodes is possible only within radio range. A clear line of sight is ideal, because any obstacles (walls, trees, etc.) significantly reduce the range. Nodes can be portable or stationary. Each node is powered by its own battery. We can use our existing **SELV system** to recharge them.
 
 *Note: This system is designed only for short **text messages**, GPS coordinates, and SOS signals. LoRa technology does not support the transmission of photos or voice.*
 
@@ -82,19 +82,19 @@ A portable (also known as a client) node works in the standard way: it is part o
 
 This means we prioritise a smaller size, a shorter antenna, and physical **durability**. The trade-off is a smaller battery capacity and shorter radio range. Given how these devices will be used, price and "replaceability" also become more important.
 
-Some interesting options for portable nodes are:
+Good options for portable nodes are e.g.:
 
 * **Heltec LoRa 32 V3**
 * **LilyGO T-Beam**
 * **LilyGO T-Echo**
 
-Heltec offers a very good price-to-performance ratio. LilyGO offers longer battery life for practical everyday use.
+Heltec offers a very good price-value ratio. LilyGO offers longer battery life for practical everyday use.
 
 ### 3. Mobile Phone and Meshtastic Software
 
 Once our nodes are ready, we need to install the software. Using a computer, we upload the appropriate [firmware](https://flasher.meshtastic.org/) to each node, depending on the device.
 
-Next, we configure the nodes. We download the [Meshtastic app](https://meshtastic.org/downloads/):
+Next, we need to configure the nodes. We download the [Meshtastic app](https://meshtastic.org/downloads/):
 
 1. To our computer
 2. Or to a mobile phone (Android or Apple)
@@ -111,7 +111,7 @@ Once configured, the nodes are ready to use. Each user will need a **mobile phon
 
 In our system, the mobile phone acts as a **terminal** - it is used to read and write messages. The node itself handles sending and receiving them. When sending a message, we can either send it to "everyone" (i.e. across our entire network) or as a DM (to a selected node). The mesh system automatically informs us whether a message has been delivered by means of an ACK delivery confirmation (from the recipient or to our network). We therefore need neither a mobile operator nor the internet. All we need is a basic physical device with Bluetooth.
 
-*Note: Be aware that a mesh network does not store messages. If the recipient is out of range (outside the signal area, or with a dead node or mobile phone), they will not receive the message. If the sender is outside the network's range, the message will not be sent.*
+*Note: Be aware that a mesh network **does not store messages**. If the recipient is out of range (outside the signal area, or with a dead node or mobile phone), they will not receive the message. If the sender is outside the network's range, the message will not be sent.*
 
 *Note: Encryption protects the content of our communication, but it does not hide the existence of radio transmissions or the communication metadata itself.*
 
@@ -133,7 +133,7 @@ The stationary node can be powered by its own **standalone solar system**. Since
 
 **Circuit breakers (fuses):**
 
-* We will place a fuse (1 A) on the battery's positive wire, as close to the battery as possible (approx. 10–20 cm).
+* We will place a simple 1A fuse on our battery's positive wire, as close to the battery as possible (approx. 10–20 cm).
 
 * The fuse protects the wiring against the consequences of a short circuit. It does not replace the battery's protection circuit (BMS/PCM).
 
@@ -178,7 +178,7 @@ We connect the battery's positive wire to the node through a fuse and into the b
 
 The battery must be able to handle the device's current draw and the charging current from the solar circuit.
 
-We ensure protection against charging at temperatures below 0 °C.
+Finally we ensure protection against charging at temperatures below 0 °C.
 
 ### 4. Portable Communication Nodes (Heltec LoRa 32 V3)
 
@@ -218,7 +218,7 @@ A 15 Ah battery will keep the central node running for approximately one week wi
 
 *Note: This calculation is based on an estimated current draw of approximately 40 mA, meaning a network with relatively low traffic and a smaller number of nodes (approx. 4–6).*
 
-Individual mobile nodes have higher power consumption. With all-day use, they usually need to be recharged daily (via USB-C) - for example, from a power bank, portable solar charger, or our [SELV system](link).
+Individual mobile nodes have higher power consumption. With all-day use, they usually need to be recharged every day (via USB-C) - for example, from a power bank, portable solar charger, or our [Emergency SELV System](/building-a-diy-off-grid-power-system-a-zero-cloud-emergency-backup).
 
 ## V. Other Ways to Build and Use a LoRa Communication System
 
@@ -226,11 +226,11 @@ Of course, a communication system can be built and used in different ways, not j
 
 For example, we can start with the absolute minimum setup: portable nodes only. The advantage is that we only need to deal with simple assembly and Meshtastic configuration. After that, we can go straight to active operation and use. The only thing we need to take care of is recharging. The cost of these small nodes is also significantly lower.
 
-Another option is to "save" the equipment needed to build a separate power supply for the central node and connect it to our SELV system instead. However, this creates a **SPOF** (Single Point of Failure): if the SELV system runs into problems, we lose both the ability to recharge the central node and our communication.
+Another option is to "save" the equipment needed to build a separate power supply for the central node and connect it to our **Emergency SELV system** instead. However, this creates a **SPOF** (Single Point of Failure): if the SELV system runs into problems, we lose both the ability to recharge the node and our communication.
 
 We can also address one of the weaknesses of LoRa and Meshtastic - losing messages when a recipient is unavailable - by adding **Store & Forward** modules, which allow messages to be stored and accessed later. On the other hand, this requires additional investment and an expansion of the existing system.
 
-To extend battery life, we can also use our system intermittently. For example, we can switch it on only during predefined time windows or just a few times a day. This significantly extends the runtime of both nodes and mobile phones. However, it also requires coordination and a disciplined approach.
+To extend battery life, we can also use our system intermittently. For example, we can switch it on only during predefined time windows or just a few times a day. This significantly extends the runtime of both nodes and mobile phones. However, it also requires coordination, be able to keep the track of time and a disciplined approach.
 
 **My personal recommendation:** 
 
@@ -238,7 +238,7 @@ Start by experimenting and "playing around" with **portable nodes** only. You ca
 
 Once you want something more reliable for crisis situations, it makes sense to add one or more stationary/central nodes. Each of them should then have its own independent solar power supply and a suitable battery.
 
-If we already have our own SELV system, let's keep it for what it does best: charging mobile phones, laptops, and now our **new companions** - personal portable nodes. :)
+If we already have our own small Emergency SELV system, let's keep it for what it does best: charging mobile phones, laptops, and now our **new companions** - personal portable nodes. :)
 
 ## VI. Conclusion: Ready and Prepared
 
