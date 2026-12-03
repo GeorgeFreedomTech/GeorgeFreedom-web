@@ -73,17 +73,15 @@ Every program on this drive survived a rigorous selection process. Just because 
 #### 👻 2.1. TAILS: Operation Mode "GHOST"
 A completely isolated, anonymous operating system that runs solely in RAM. It ignores the host OS and leaves absolutely no trace (digital DNA) on the machine after the USB is removed.
 
-##### 2.1.1. Capabilities & Limitations
-**Connectivity:** All traffic is forced through Tor. Your IP and MAC address are masked by default.
+**Capabilities & Limitations:**
 
-**Amnesia:** Anything you create and do not explicitly save to an external drive or encrypted persistence volume disappears forever upon shutdown.
+* **Connectivity:** All traffic is forced through Tor. Your IP and MAC address are masked by default.
 
-**Productivity:** Includes a full suite of tools (LibreOffice, GIMP, KeePassXC)-you can work, write, and create just as you would on a standard desktop.
+* **Amnesia:** Anything you create and do not explicitly save to an external drive or encrypted persistence volume disappears forever upon shutdown.
 
-##### 2.1.2. Interaction with the Host (Target) PC
-Tails behaves differently depending on the machine you connect it to:
+* **Productivity:** Includes a full suite of tools (LibreOffice, GIMP, KeePassXC)-you can work, write, and create just as you would on a standard desktop.
 
-### Operating System Access
+### Operating System Access: Interaction with the Host PC
 
 | System | Access | Capabilities / Limitations |
 |---|---|---|
@@ -93,22 +91,22 @@ Tails behaves differently depending on the machine you connect it to:
 | 🍏 **macOS (modern)** | ⚠️ Limited | FileVault encryption and APFS compatibility can prevent or restrict access to internal storage. |
 | 🍎 **macOS (Apple Silicon)** | ⛔ Not supported | Standard Tails builds target x86-64, not ARM. They cannot boot natively on M1/M2/M3 Macs. |
 
-**Important:** Tails prioritizes security over unrestricted disk access. Internal drives are not automatically accessible in every configuration.
+*Note: Tails prioritizes security over unrestricted disk access. Internal drives are not automatically accessible in every configuration.*
 
-*Access to Windows drives depends on encryption, filesystem compatibility, and mount permissions.
+*Note: Access to Windows drives depends on encryption, filesystem compatibility, and mount permissions.*
 
 #### ⚔️ 2.2. KALI LINUX: Operation Mode "SWORD"
 An offensive operating system running with full root privileges. It is designed for breaking, fixing, diagnosing, and dominating hardware. On a network, it is "loud" and visible (not anonymous by default).
 
-##### 2.2.1. Capabilities & Limitations
-**Unlimited Power:** You have absolute control over the hardware (Wi-Fi cards, drives, ports), bypassing Windows permissions entirely.
+**Capabilities & Limitations:**
 
-**Visibility:** Your traffic is visible to network administrators. Your IP address is real. It is not suitable for covert communication unless you manually configure Tor or VPNs.
+* **Unlimited Power:** You have absolute control over the hardware (Wi-Fi cards, drives, ports), bypassing Windows permissions entirely.
 
-**Persistence:** Unlike Tails, Kali does not aggressively wipe RAM on shutdown and can be configured to save changes.
+* **Visibility:** Your traffic is visible to network administrators. Your IP address is real. It is not suitable for covert communication unless you manually configure Tor or VPNs.
 
-##### 2.2.2. Interaction with the Host (Target) PC
-### Operating System Access
+***Persistence:** Unlike Tails, Kali does not aggressively wipe RAM on shutdown and can be configured to save changes.
+
+### Operating System Access: Interaction with the Host PC
 
 | System | Access | Capabilities / Limitations |
 |---|---|---|
@@ -119,7 +117,7 @@ An offensive operating system running with full root privileges. It is designed 
 | 🍏 **macOS (Intel, no FileVault)** | ⚠️ Limited | APFS is generally readable, but write support is experimental or unsupported. Older HFS+ drives offer better compatibility. |
 | 🍎 **macOS (Apple Silicon)** | ⛔ Not directly supported | Standard Kali USB images target x86-64, not ARM. Apple Silicon also requires specific external-boot authorization. |
 
-**Important:** Standard Kali Live USB is not a universal solution for every system. Hardware compatibility, disk encryption, filesystem support, and boot security determine the actual level of access.
+*Note: Standard Kali Live USB is not a universal solution for every system. Hardware compatibility, disk encryption, filesystem support, and boot security determine the actual level of access.*
 
 ### 3. VeraCrypt (The Vault)
 **Why:** The balanced universal standard. BitLocker is Windows-only; FileVault is Apple-only. VeraCrypt runs on everything (Win/Lin/Mac). The file container `.hc` is easy to backup and transport.
@@ -163,7 +161,7 @@ It is important to emphasize that **every software tool listed here is completel
 
 The only monetary cost is the vessel itself - the USB drive. Treat it as essential gear, not office supply. Choose a rugged, high-quality unit (metal or rubberized casing) capable of surviving physical stress, moisture, and dust; with a good capacity - in my opinion 32 GB is a bare minimum and anything between 64 - 128 GB should be perfect. The software costs nothing, but the capability it provides is priceless.
 
-An example of my EDC kit with Cyber-EDC in it
+*An example of my EDC kit with Cyber-EDC in it*
 ![Cyber EDC](images/cyber-edc.jpg)
 
 ## Operational Strategy: Modes of Use & Redundancy
@@ -179,15 +177,17 @@ Therefore, the optimal strategy is to build **two identical EDC-USB drives**. Th
 ## III. The Cognitive Anchor: `README_EMERGENCY.md`
 In a crisis - whether due to time pressure, fatigue, stress, or a hostile environment-humans suffer from "tunnel vision." Memory and cognitive functions degrade. We need compensation. The `README_EMERGENCY.md` file is not just "documentation." It is an **operational checklist**. So you can focus on solving the problem, not on remembering where stuff is or how to operate a tool.
 
-### 1. Key features:
+### 1. The Blueprint: Designing the README_EMERGENCY.md
+To ensure the file serves its purpose as a cognitive anchor, it should have a logic structure. Here is the template for building your own.
+
+**Key features:**
+
 * **Universal Readability:** Markdown (`.md`) ensures legibility in Notepad on Windows 98, a Linux terminal (`cat`), or a modern IDE.
 
 * **"Action-Reaction" Structure:** No theory. A map of the drive, overview of toools, quick description and direct instructions.
 
-### 2. The Blueprint: Designing the README_EMERGENCY.md
-To ensure the file serves its purpose as a cognitive anchor, it should have a logic structure. Here is the template for building your own.
+#### 1.1. The Tactical Skeleton:
 
-#### 2.1. The Tactical Skeleton 
 Do not organize alphabetically. Organize by priority of survival (Logical Flow):
 
 ```text
@@ -249,7 +249,7 @@ A list of things that will inevitably go wrong and how to handle it - e.g.:
 
 ---
 
-Cyber EDC Structure - example:
+*Cyber EDC Structure - example:*
 
 ```text
 [USB ROOT] 
