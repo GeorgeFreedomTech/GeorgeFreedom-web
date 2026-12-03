@@ -70,6 +70,7 @@ Every program on this drive survived a rigorous selection process. Just because 
 * **Kali** is loud, aggressive, and packed with tools. It is the active "mechanic" for repair, penetration, and reconnaissance.
 
 **Detailed Operational Profiles (Tails and Kali)**
+
 #### 👻 2.1. TAILS: Operation Mode "GHOST"
 A completely isolated, anonymous operating system that runs solely in RAM. It ignores the host OS and leaves absolutely no trace (digital DNA) on the machine after the USB is removed.
 
@@ -85,15 +86,13 @@ A completely isolated, anonymous operating system that runs solely in RAM. It ig
 
 | System | Access | Capabilities / Limitations |
 |---|---|---|
-| 🪟 **Windows (standard)** | ✅ Full* | Can access documents, photos, and system files on unencrypted drives. Useful for data recovery. |
+| 🪟 **Windows (standard)** | ✅ Full | Can access documents, photos, and system files on unencrypted drives. Useful for data recovery. Access depends on encryption, filesystem compatibility, and mount permissions |
 | 🐧 **Linux (Ext4)** | ⚠️ Conditional | Native filesystem support. Setting an Administration Password at startup enables administrative operations and write access to internal drives. |
 | 🔒 **Encrypted drives (BitLocker / LUKS)** | 🔒 Locked | Data remains inaccessible without the corresponding decryption key or password. |
 | 🍏 **macOS (modern)** | ⚠️ Limited | FileVault encryption and APFS compatibility can prevent or restrict access to internal storage. |
 | 🍎 **macOS (Apple Silicon)** | ⛔ Not supported | Standard Tails builds target x86-64, not ARM. They cannot boot natively on M1/M2/M3 Macs. |
 
 *Note: Tails prioritizes security over unrestricted disk access. Internal drives are not automatically accessible in every configuration.*
-
-*Note: Access to Windows drives depends on encryption, filesystem compatibility, and mount permissions.*
 
 #### ⚔️ 2.2. KALI LINUX: Operation Mode "SWORD"
 An offensive operating system running with full root privileges. It is designed for breaking, fixing, diagnosing, and dominating hardware. On a network, it is "loud" and visible (not anonymous by default).
@@ -104,7 +103,7 @@ An offensive operating system running with full root privileges. It is designed 
 
 * **Visibility:** Your traffic is visible to network administrators. Your IP address is real. It is not suitable for covert communication unless you manually configure Tor or VPNs.
 
-***Persistence:** Unlike Tails, Kali does not aggressively wipe RAM on shutdown and can be configured to save changes.
+* **Persistence:** Unlike Tails, Kali does not aggressively wipe RAM on shutdown and can be configured to save changes.
 
 ### Operating System Access: Interaction with the Host PC
 
