@@ -78,7 +78,7 @@ A completely isolated, anonymous operating system that runs solely in RAM. It ig
 
 **Amnesia:** Anything you create and do not explicitly save to an external drive or encrypted persistence volume disappears forever upon shutdown.
 
-**Productivity:** Includes a full suite of tools (LibreOffice, GIMP, KeePassXC)—you can work, write, and create just as you would on a standard desktop.
+**Productivity:** Includes a full suite of tools (LibreOffice, GIMP, KeePassXC)-you can work, write, and create just as you would on a standard desktop.
 
 ##### 2.1.2. Interaction with the Host (Target) PC
 Tails behaves differently depending on the machine you connect it to:
@@ -177,95 +177,80 @@ Therefore, the optimal strategy is to build **two identical EDC-USB drives**. Th
 
 
 ## III. The Cognitive Anchor: `README_EMERGENCY.md`
-In a crisis - whether due to time pressure, fatigue, stress, or a hostile environment—humans suffer from "tunnel vision." Memory and cognitive functions degrade. We need compensation. The `README_EMERGENCY.md` file is not just "documentation." It is an **operational checklist**. It is designed to replace memory when you need to focus your brainpower on solving the problem, not on remembering how to operate a tool.
+In a crisis - whether due to time pressure, fatigue, stress, or a hostile environment-humans suffer from "tunnel vision." Memory and cognitive functions degrade. We need compensation. The `README_EMERGENCY.md` file is not just "documentation." It is an **operational checklist**. So you can focus on solving the problem, not on remembering where stuff is or how to operate a tool.
 
-### 1. Key features for orientation under pressure:
+### 1. Key features:
 * **Universal Readability:** Markdown (`.md`) ensures legibility in Notepad on Windows 98, a Linux terminal (`cat`), or a modern IDE.
 
-* **"Action-Reaction" Structure:** No theory. Only direct instructions: "To do X -> Run file Y -> Click here."
-
-* **Cross-Platform Routing:** Immediately directs you to the correct executable (Win/Lin/Mac) so you don’t waste time testing incompatible files.
-
-* **Safety Breaker:** The very first lines remind you of critical protocols (Dismount VeraCrypt) that might be forgotten in haste, preventing data corruption. This file is the difference between "having the tools" and "having immediate operational capability."
+* **"Action-Reaction" Structure:** No theory. A map of the drive, overview of toools, quick description and direct instructions.
 
 ### 2. The Blueprint: Designing the README_EMERGENCY.md
 To ensure the file serves its purpose as a cognitive anchor, it should have a logic structure. Here is the template for building your own.
 
-#### 2.1. The Tactical Skeleton (Logical Flow)
-Do not organize alphabetically. Organize by priority of survival:
+#### 2.1. The Tactical Skeleton 
+Do not organize alphabetically. Organize by priority of survival (Logical Flow):
 
 ```text
 ┌─────────────────────┐
-│  Data Preservation  │
+│         Map         │
+│    Disk Structure   │
+│      Overview       │
 └─────────────────────┘
-        │
-        ▼
+           │
+           ▼
 ┌─────────────────────┐
-│     Orientation     │
+│    Boot Systems     │
+│      Overview       │
 └─────────────────────┘
-        │
-        ▼
+           │
+           ▼
 ┌─────────────────────┐
-│       Action        │
+│ Private Data Access │
+└─────────────────────┘
+           │
+           ▼
+┌─────────────────────┐
+│     Apps & Tools    │
+│      Overview       │
+└─────────────────────┘
+           │
+           ▼
+┌─────────────────────┐
+│   Troubleshooting   │
 └─────────────────────┘
 ```
 
-> **A. ⚠️ CRITICAL SAFETY PROTOCOLS (Top Priority)**
+> **A. 🗺️ TERRAIN MAP**
 
-Before the user executes a single command, they must know what not to do to avoid catastrophe.
+A visual map of the drive (structure). In high-stress situations, browsing through folders blindly wastes time.
 
-* **Data Corruption:** Explicit instructions on when it is safe to remove the drive (Dismounting VeraCrypt volumes).
+> **B. 🖥️ BOOT SYSTEMS**
 
-* **OPSEC:** What to do if confiscation or compromise is imminent.
+For situations where you need to bypass the host OS entirely. Include instructions how to use the boot systems and a brief description.
 
-> **B. 🗺️ TERRAIN MAP (Directory Tree)**
+> **C. ⚠️ PRIVATE DATA**
 
-A visual map of the drive. In high-stress situations, browsing through folders blindly wastes time.
+A quick reminder of how to get to your private data from the encrypted part of the drive.
 
-* **Display:** Where the Intel (Knowledge) is stored, where the Tools are, and where the Boot Images reside.
+> **D. 🛠️ TOOLS**
 
-> **C. 🖥️ BOOT SYSTEMS (Independent OS)**
+The largest section. Basic description of all the apps and tools available. Group them by "profile", not by name - (e.g. recovery, network, maps ..).
 
-For situations where you need to bypass the host OS entirely.
 
-Structure per System:
+> **E. 🚑 TROUBLESHOOTING** 
 
-* **Name:** (e.g., Tails, Kali).
+A list of things that will inevitably go wrong and how to handle it - e.g.:
 
-* **Purpose:** One sentence (e.g., "For total anonymity" or "For offensive repair").
+* **Boot Failures** 
 
-* **Deployment Trigger:** When to use it (e.g., "Use when the host PC is untrusted or infected").
+* **Permission Errors** 
 
-> **D. 🛠️ LIVE TOOLS (Cross-Platform Arsenal)**
-
-The largest section. Group tools by Mission Profile, not by name.
-
-* **Sector 1:** VAULT & ACCESS (VeraCrypt, KeePass) - *How do I access my documents?*
-
-* **Sector 2:** RECOVERY & REPAIR (DMDE, TestDisk) - *How do I salvage deleted files?*
-
-* **Sector 3:** RECON & NETWORK (Nmap, Wireshark) - *Who else is on this network?*
-
-* **Sector 4:** INTEL LIBRARY (Maps, PDFs) - *How do I open the topo map without internet?*
-
-For each tool include:
-
-* **Path to Executable:** Clear location for Windows (.exe), Linux (binary), and Mac (.app).
-
-* **Kick-start Guide:** A simplified "Click here -> Select this -> Done" instruction.
-
-> **E. 🚑 TROUBLESHOOTING (Field Repair)** 
-
-A list of things that will inevitably go wrong when you need them most.
-
-* **Boot Failures:** What to do if the PC ignores the USB (Secure Boot settings).
-
-* **Permission Errors:** How to handle chmod +x on Linux or Gatekeeper on Mac.
-
-* **Hardware Issues:** What if the network card isn’t detected? (Driver fallbacks).
+* **Hardware Issues**
 
 ---
-Cyber EDC Structure:
+
+Cyber EDC Structure - example:
+
 ```text
 [USB ROOT] 
 │ 
@@ -319,6 +304,6 @@ A tool you haven’t personally tested is a liability, not an asset. Just as you
 ## Summary
 Much more valuable than the physical EDC-USB drive itself (actually a pair) was the intellectual work required to build it: defining **what** a digital EDC should contain, **why** it exists, and **how** (in what scenarios) I intend to use it. Once I defined these strategic goals, selecting the specific tools was the easy part.
 
-—
+-
 
 *With this in mind, use this framework to craft a variation that reflects your personal reality - taking into account your specific environment, resources, and goals.*
