@@ -303,6 +303,6 @@ A tool you haven’t personally tested is a liability, not an asset. Just as you
 ## Summary
 Much more valuable than the physical EDC-USB drive itself (actually a pair) was the intellectual work required to build it: defining **what** a digital EDC should contain, **why** it exists, and **how** (in what scenarios) I intend to use it. Once I defined these strategic goals, selecting the specific tools was the easy part.
 
--
+—
 
 *With this in mind, use this framework to craft a variation that reflects your personal reality - taking into account your specific environment, resources, and goals.*
