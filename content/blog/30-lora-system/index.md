@@ -1,5 +1,5 @@
 +++
-title = "Building an Off-Grid LoRa Communication System: Independent Meshtastic Network"
+title = "Building an Off-Grid LoRa Communication System: Decentralized Meshtastic Network"
 description = "How to build an independent LoRa-based Meshtastic network for off-grid communication. A practical backup system for sending messages when mobile networks and the internet are unavailable."
 date = 2026-12-02
 type = "article"
