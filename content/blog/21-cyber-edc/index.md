@@ -173,82 +173,59 @@ Therefore, the optimal strategy is to build **two identical EDC-USB drives**. Th
 **Redundancy:** Following the rule "Two is one, and one is none," the second drive acts as a critical hardware backup in case of loss, corruption, or physical damage.
 
 
-## III. The Cognitive Anchor: `README_EMERGENCY.md`
-In a crisis - whether due to time pressure, fatigue, stress, or a hostile environment-humans suffer from "tunnel vision." Memory and cognitive functions degrade. We need compensation. The `README_EMERGENCY.md` file is not just "documentation." It is an **operational checklist**. So you can focus on solving the problem, not on remembering where stuff is or how to operate a tool.
+## III. The Cognitive Anchor: Organizing Your Digital Resources
+In a crisis, whether due to time pressure, fatigue, stress, or a hostile environment, our ability to think clearly, recall information, and make decisions can deteriorate. A well-organized Cyber EDC helps compensate for these limitations. It is not enough to have the right tools and information available; you must also be able to find and use them quickly, without unnecessary searching or guesswork.
 
-### 1. The Blueprint: Designing the README_EMERGENCY.md
-To ensure the file serves its purpose as a cognitive anchor, it should have a logic structure. Here is the template for building your own.
+This requires two things: a clear folder structure that organizes your tools and knowledge, and a `README_EMERGENCY.md` file that serves as an operational guide to the entire drive. Together, they turn a collection of files and applications into a system you can navigate and operate even under pressure.
+
+## The Operational Guide: README_EMERGENCY.md
+
+The README should follow a logical sequence based on practical needs, not alphabetical order or software categories. Its purpose is to help you quickly understand what is available, access what you need, and deal with common problems.
 
 **Key features:**
 
 * **Universal Readability:** Markdown (`.md`) ensures legibility in Notepad on Windows 98, a Linux terminal (`cat`), or a modern IDE.
 
-* **"Action-Reaction" Structure:** No theory. A map of the drive, overview of toools, quick description and direct instructions.
+* **"Action-Reaction" Structure:** No theory. A map of the drive, overview of tools, quick description and direct instructions.
 
-#### 1.1. The Tactical Skeleton:
-
-Do not organize alphabetically. Organize by priority of survival (Logical Flow):
+*Cyber EDC README_EMERGENCY.md - example:*
 
 ```text
-┌─────────────────────┐
-│         Map         │
-│    Disk Structure   │
-│      Overview       │
-└─────────────────────┘
-           │
-           ▼
-┌─────────────────────┐
-│    Boot Systems     │
-│      Overview       │
-└─────────────────────┘
-           │
-           ▼
-┌─────────────────────┐
-│ Private Data Access │
-└─────────────────────┘
-           │
-           ▼
-┌─────────────────────┐
-│     Apps & Tools    │
-│      Overview       │
-└─────────────────────┘
-           │
-           ▼
-┌─────────────────────┐
-│   Troubleshooting   │
-└─────────────────────┘
+README_EMERGENCY.md
+│
+├── A. TERRAIN MAP
+│      Overview of the drive structure,
+│      folders, and their contents.
+│
+├── B. BOOT SYSTEMS
+│      Available bootable operating systems,
+│      their purpose, and startup instructions.
+│
+├── C. PRIVATE DATA
+│      Instructions for accessing
+│      your encrypted data.
+│
+├── D. TOOLS
+│      Available applications and utilities,
+│      grouped by practical use.
+│
+└── E. TROUBLESHOOTING
+       Common problems, error messages,
+       and practical solutions.
 ```
 
-> **A. 🗺️ TERRAIN MAP**
+## The Digital Architecture: Organizing Your Cyber EDC
 
-A visual map of the drive (structure). In high-stress situations, browsing through folders blindly wastes time.
+The Cyber EDC structure - how we organize our tools and data - is completely up to us. We should keep it simple and easy to navigate. 
 
-> **B. 🖥️ BOOT SYSTEMS**
+**Key features:**
 
-For situations where you need to bypass the host OS entirely. Include instructions how to use the boot systems and a brief description.
+* **Logical Separation:** Keep knowledge, tools, private data, and bootable systems clearly separated. Each category has a distinct purpose and predictable location.
 
-> **C. ⚠️ PRIVATE DATA**
-
-A quick reminder of how to get to your private data from the encrypted part of the drive.
-
-> **D. 🛠️ TOOLS**
-
-The largest section. Basic description of all the apps and tools available. Group them by "profile", not by name - (e.g. recovery, network, maps ..).
+* **Simple & Scalable:** Use a consistent naming convention and a shallow folder hierarchy. Make the structure easy to understand at a glance, while allowing new tools and resources to be added without reorganizing the entire drive.
 
 
-> **E. 🚑 TROUBLESHOOTING** 
-
-A list of things that will inevitably go wrong and how to handle it - e.g.:
-
-* **Boot Failures** 
-
-* **Permission Errors** 
-
-* **Hardware Issues**
-
----
-
-*Cyber EDC Structure - example:*
+*Cyber EDC Folder Structure - example:*
 
 ```text
 [USB ROOT] 
